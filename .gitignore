@@ -1,0 +1,49 @@
+.DS_Store
+**/xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+raspberry_pi/config.json
+.env
+.env.*
+*.log
+*.bak
+*.p12
+*.p8
+*.mobileprovision
+*.pem
+*.key
+*.sqlite*
+*.store
+
+# Local signing and development-only records
+LocalSigning.xcconfig
+BETA_RELEASE_READINESS_REPORT.md
+REPOSITORY_CONSOLIDATION_REPORT.md
+stage*_report.md
+condition_scoring_improvement_report.md
+integration_spec_report.md
+nametag_auto_sync_report.md
+ui_redesign_report.md
+requirements.md
+scoring_design.md
+raspberry_pi/README.md
+tools/
+
+# Generated workspace and local Xcode state
+**/project.xcworkspace/
+
+# Internal final audit
+FINAL_RELEASE_READINESS_REPORT.md
+
+# Internal investigations and release preparation reports
+/BETA_RELEASE_PREPARATION_REPORT.md
+/CURRENT_RELEASE_STATUS_REPORT.md
+/UI_TEST_FIX_REPORT.md
+/GITHUB_RELEASE_PREPARATION_REPORT.md
+
+/GITHUB_RELEASE_REPORT.md

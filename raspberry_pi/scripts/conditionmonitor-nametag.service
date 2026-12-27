@@ -1,0 +1,16 @@
+# Example only: replace USERNAME and absolute paths for your installation.
+[Unit]
+Description=ConditionMonitor NameTag prototype
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=USERNAME
+WorkingDirectory=/path/to/ConditionMonitor/raspberry_pi
+ExecStart=/path/to/ConditionMonitor/raspberry_pi/scripts/start.sh /path/to/ConditionMonitor/raspberry_pi/config.json
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
